@@ -1,0 +1,19 @@
+{
+  "name": "functional-stack-render",
+  "version": "0.1.0",
+  "description": "Renders optimizer JSON to Markdown pill-tray-week file (Obsidian-compatible) + HTML dashboard widget + events.jsonl entry. Single-purpose render layer.",
+  "author": "Ed Gomberg",
+  "license": "MIT",
+  "marketplace_categories": ["health", "supplements", "render", "obsidian"],
+  "trigger_phrases": [
+    "/functional-stack-render",
+    "render my tray",
+    "build my pill schedule file",
+    "make the pill tray file"
+  ],
+  "composes_with": [
+    "functional-stack-optimizer"
+  ],
+  "skill_file": "SKILL.md",
+  "scripts": ["scripts/render.py"]
+}
